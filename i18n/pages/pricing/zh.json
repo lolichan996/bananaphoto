@@ -1,0 +1,154 @@
+{
+  "pricing": {
+    "name": "pricing",
+    "label": "定价",
+    "title": "选择适合您的创作套餐",
+    "description": "从免费试用到专业创作，满足不同需求的 AI 图像生成服务。",
+    "groups": [
+      {
+        "name": "monthly",
+        "title": "月度订阅",
+        "label": "推荐"
+      },
+      {
+        "name": "credits",
+        "title": "积分包"
+      }
+    ],
+    "items": [
+      {
+        "group": "credits",
+        "title": "试用包",
+        "description": "体验 NanoBanana AI 的强大功能",
+        "features_title": "包含",
+        "features": [
+          "5 张高质量 AI 生成图片",
+          "支持文生图和图生图模式",
+          "多种艺术风格选择",
+          "高分辨率输出",
+          "永不过期"
+        ],
+        "interval": "one-time",
+        "amount": 490,
+        "cn_amount": 490,
+        "currency": "CNY",
+        "price": "¥4.9",
+        "unit": "CNY",
+        "is_featured": false,
+        "tip": "一次购买，永久有效！",
+        "button": {
+          "title": "立即购买",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "trial_pack",
+        "product_name": "NanoBanana 试用包",
+        "credits": 5,
+        "valid_months": 0,
+        "subscription_tier": "trial"
+      },
+      {
+        "group": "monthly",
+        "title": "基础会员",
+        "description": "适合个人创作者和设计爱好者",
+        "features_title": "包含",
+        "features": [
+          "每日 3 张图片生成额度",
+          "支持所有生成模式",
+          "高级提示词优化",
+          "优先生成队列",
+          "图片历史记录保存",
+          "24/7 客服支持"
+        ],
+        "interval": "monthly",
+        "amount": 1490,
+        "cn_amount": 1490,
+        "currency": "CNY",
+        "price": "¥14.9",
+        "unit": "CNY/月",
+        "is_featured": false,
+        "tip": "每日额度自动重置",
+        "button": {
+          "title": "开始订阅",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "basic_monthly",
+        "product_name": "NanoBanana 基础会员",
+        "credits": 90,
+        "valid_months": 1,
+        "subscription_tier": "basic",
+        "daily_limit": 3
+      },
+      {
+        "group": "monthly",
+        "title": "中级会员",
+        "description": "适合专业设计师和内容创作者",
+        "label": "热门",
+        "features_title": "包含基础会员所有功能，另加",
+        "features": [
+          "每日 10 张图片生成额度",
+          "批量生成功能",
+          "高优先级生成",
+          "无限历史记录存储",
+          "高级风格模板",
+          "API 访问权限",
+          "优先新功能体验"
+        ],
+        "interval": "monthly",
+        "amount": 2990,
+        "cn_amount": 2990,
+        "currency": "CNY",
+        "price": "¥29.9",
+        "unit": "CNY/月",
+        "is_featured": true,
+        "tip": "最受欢迎的选择！",
+        "button": {
+          "title": "立即订阅",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "premium_monthly",
+        "product_name": "NanoBanana 中级会员",
+        "credits": 300,
+        "valid_months": 1,
+        "subscription_tier": "premium",
+        "daily_limit": 10
+      },
+      {
+        "group": "monthly",
+        "title": "高级会员",
+        "description": "适合企业和重度使用者",
+        "features_title": "包含中级会员所有功能，另加",
+        "features": [
+          "每日 20 张图片生成额度",
+          "企业级 API 调用",
+          "自定义模型训练",
+          "白名单快速生成",
+          "专属客服支持",
+          "商业许可证",
+          "数据导出功能"
+        ],
+        "interval": "monthly",
+        "amount": 3990,
+        "cn_amount": 3990,
+        "currency": "CNY",
+        "price": "¥39.9",
+        "unit": "CNY/月",
+        "is_featured": false,
+        "tip": "企业级专业服务",
+        "button": {
+          "title": "联系销售",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "pro_monthly",
+        "product_name": "NanoBanana 高级会员",
+        "credits": 600,
+        "valid_months": 1,
+        "subscription_tier": "pro",
+        "daily_limit": 20
+      }
+    ]
+  }
+}
